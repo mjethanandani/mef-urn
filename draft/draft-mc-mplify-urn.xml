@@ -41,7 +41,9 @@
       </address>
     </author>
     <author fullname="Michał Łączyński" initials="M."
-            surname="Łączyński">
+            surname="Łączyński"
+            asciiFullname="Michal Laczynski"
+            asciiSurname="Laczynski">
       <organization>Amartus</organization>
 
       <address>
@@ -100,10 +102,10 @@
       <t>
 	The existing "mef" URN namespace remains valid. URNs
 	previously assigned under "urn:mef:*" continue to be valid and
-	will not be reassigned or retired. However, no new assignments 
-	will be made under ‘mef’. Any new resources will be
-	assigned URNs under the "mplify" namespace. URNs under ‘mef’ 
-	and ‘mplify’ are distinct identifiers. No equivalence is 
+	will not be reassigned or retired. However, no new assignments
+	will be made under "mef". Any new resources will be
+	assigned URNs under the "mplify" namespace. URNs under "mef"
+	and "mplify" are distinct identifiers. No equivalence is
 	implied between urn:mef:X and urn:mplify:X.
       </t>
       <section title="Terminology">
